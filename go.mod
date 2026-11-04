@@ -6,9 +6,9 @@ require (
 	github.com/charmbracelet/bubbletea v1.3.10
 	github.com/charmbracelet/lipgloss v1.1.0
 	github.com/google/go-cmp v0.7.0
-	github.com/kcp-dev/client-go v0.0.0-20261030213110-250137c16eb2
+	github.com/kcp-dev/client-go v0.0.0-20261103142253-8b269f688ffe
 	github.com/kcp-dev/logicalcluster/v3 v3.0.5
-	github.com/kcp-dev/sdk v0.0.0-20261030213135-2de1006114a5
+	github.com/kcp-dev/sdk v0.0.0-20261103102357-ae9e1678fd4b
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.0.10
 	github.com/stretchr/testify v1.11.1

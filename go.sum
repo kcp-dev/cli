@@ -104,12 +104,12 @@ github.com/json-iterator/go v1.1.12 h1:PV8peI4a0ysnczrg+LtxykD8LfKY9ML6u2jnxaEnr
 github.com/json-iterator/go v1.1.12/go.mod h1:e30LSqwooZae/UwlEbR2852Gd8hjQvJoHmT4TnhNGBo=
 github.com/kcp-dev/apimachinery/v2 v2.0.0-20261030211804-fdca4391d570 h1:JPMIiL0BstMxEQ42XCSZjybd9aq7KmBnQsETIrxwUR0=
 github.com/kcp-dev/apimachinery/v2 v2.0.0-20261030211804-fdca4391d570/go.mod h1:Ofl5G63tVCGIjnjOjKo3mvveWJpstPrgWdXxmFTEzpE=
-github.com/kcp-dev/client-go v0.0.0-20261030213110-250137c16eb2 h1:2s/MGIHeEtDZ1LYDhIyWAPHdnVDlVEWuG1eGxKtkUJA=
-github.com/kcp-dev/client-go v0.0.0-20261030213110-250137c16eb2/go.mod h1:/UnVNOvbn0dr12USh6F3FUNHUe3Ot7C33R/lBdVnIMU=
+github.com/kcp-dev/client-go v0.0.0-20261103142253-8b269f688ffe h1:b/iobgl1ald/faTh28kNeqZAiXkgbK86CmW/mZu/kBg=
+github.com/kcp-dev/client-go v0.0.0-20261103142253-8b269f688ffe/go.mod h1:ef+LCStXmtIDdbO7oeXizo1RbWg0qqmMT2WkGnxzqJM=
 github.com/kcp-dev/logicalcluster/v3 v3.0.5 h1:JbYakokb+5Uinz09oTXomSUJVQsqfxEvU4RyHUYxHOU=
 github.com/kcp-dev/logicalcluster/v3 v3.0.5/go.mod h1:EWBUBxdr49fUB1cLMO4nOdBWmYifLbP1LfoL20KkXYY=
-github.com/kcp-dev/sdk v0.0.0-20261030213135-2de1006114a5 h1:p3YxmPj7eq1dDJmSM8XRMoL52X1YqrOjS0CqNUT8Slc=
-github.com/kcp-dev/sdk v0.0.0-20261030213135-2de1006114a5/go.mod h1:s9d2IJ5stY5v2DfGp5z70bBKdpAwwyub1pAAqH3jZ6c=
+github.com/kcp-dev/sdk v0.0.0-20261103102357-ae9e1678fd4b h1:4AM6t7I8AF9sk0PV9nPN9xpUUkCiWBCJ5IsR0Ftiqj8=
+github.com/kcp-dev/sdk v0.0.0-20261103102357-ae9e1678fd4b/go.mod h1:BHkFw3ujhQpoe5iULa0QEe2codPVRIy1208s+OqSAQQ=
 github.com/kr/pretty v0.3.1 h1:flRD4NNwYAUpkphVc1HcthR4KEIFJ65n8Mw5qdRn3LE=
 github.com/kr/pretty v0.3.1/go.mod h1:hoEshYVHaxMs3cyo3Yncou5ZscifuDolrwPKZanG3xk=
 github.com/kr/text v0.2.0 h1:5Nx0Ya0ZqY2ygV366QzturHI13Jq95ApcVaJBhpS+AY=
